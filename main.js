@@ -85,8 +85,6 @@ function promptDelete() {
     return;
   }
   users.splice(index, 1);
-
-  alert("User deleted successfully");
   renderUsers();
 }
 
